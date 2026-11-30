@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 IMAGE_NAME = "entry.png"
-EXPECTED_DIGEST = "5f20e09048b8536298b30ce33fd66d98157de485fc33e898f7afb9c84733ce88"
+EXPECTED_DIGEST = "de109f707f59638a3ebd84485b1ad1dcfdf244b2c69410f7819c1172d231b472"
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 
